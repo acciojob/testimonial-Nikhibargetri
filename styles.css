@@ -1,1 +1,28 @@
 /*  your css code here. If applicable */
+/* Main section container */
+.testimonial-section {
+  background-color: #f5f5f5;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+/* Section title */
+.testimonial-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Individual testimonial box */
+.testimonial {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Author styling */
+.author {
+  text-align: right;
+  font-style: italic;
+  margin-top: 10px;
+}
